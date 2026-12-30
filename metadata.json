@@ -1,0 +1,6 @@
+{
+  "name": "ATtiny13 Key Studio",
+  "description": "Интерактивный генератор, симулятор и конструктор ассемблерной прошивки эмулятора-дубликатора ключей Dallas DS1990A, Cyfral, Metakom и RW1990 на ATtiny13 с индикацией WS2812B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
